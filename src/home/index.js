@@ -8,5 +8,6 @@ import "@emcjs/fe/ui/form/button/Button.js";
 import "@emcjs/fe/ui/form/FormField.js";
 import "@emcjs/fe/ui/form/FormGroup.js";
 import "@emcjs/fe/ui/progress/ProgressBar.js";
+import "@emcjs/fe/ui/SignalIndicator.js";
 
 ActionMessage.info({text: "A new Message"});

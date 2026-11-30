@@ -14,7 +14,6 @@ import {init} from "../form/util/formLoader.js";
 await init();
 
 const formContext = new FormContext();
-formContext.allowEnter = true;
 formContext.hideErrors = true;
 const formContainerEl = document.getElementById("form");
 formContext.registerFormContainer(formContainerEl);
@@ -52,7 +51,7 @@ formContext.addEventListener("error", (event) => {
 const actionEl = document.getElementById("action");
 actionEl.setValueRenderer((value) => value ? `Entered value: ${value}` : "");
 actionEl.addEventListener("action", async () => {
-    const value = await ModalDialog.prompt("enter text", "enter text to display");
+    const value = await ModalDialog.prompt("enter text", "enter text to display", actionEl.value);
     if (value) {
         actionEl.value = value;
     } else {

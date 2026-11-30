@@ -15,7 +15,6 @@ import "@emcjs/fe/ui/form/FormContainer.js";
 import "@emcjs/fe/loader/FormComponentsLoader.js";
 
 const formContext = new FormContext();
-formContext.allowEnter = false;
 const formContainerEl = document.getElementById("form");
 formContext.registerFormContainer(formContainerEl);
 
