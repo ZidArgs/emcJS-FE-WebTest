@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "description": "Modular JS API - Frontend",
   "author": "Denis Weiß (ZidArgs)",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "homepage": "https://github.com/ZidArgs/emcJS-FE-WebTest",
   "repository": {
     "type": "git",
