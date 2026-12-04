@@ -1,5 +1,5 @@
 import FileLoader from "@emcjs/core/util/file/FileLoader.js";
-import ObservableStorage from "@emcjs/core/data/storage/observable/ObservableStorage.js";
+import BufferedStorage from "@emcjs/core/data/storage/buffered/BufferedStorage.js";
 import HotkeyHandler from "@emcjs/core/util/HotkeyHandler.js";
 import KeySequence from "@emcjs/core/util/keyboard/KeySequence.js";
 import SettingsOverlay from "@emcjs/fe/ui/settings/SettingsOverlay.js";
@@ -8,7 +8,7 @@ import SettingsConfigHandler from "@emcjs/fe/util/settings/SettingsConfigHandler
 import "@emcjs/fe/ui/Page.js";
 
 /* SETTINGS */
-const settingsStorage = new ObservableStorage();
+const settingsStorage = new BufferedStorage();
 
 const openSettingsButtonEl = document.getElementById("open-settings");
 const settingsOverlayEl = new SettingsOverlay();
@@ -51,7 +51,7 @@ settingsOverlayEl.addEventListener("cancel", () => {
 });
 
 /* OPTIONS */
-const optionsStorage = new ObservableStorage();
+const optionsStorage = new BufferedStorage();
 
 const openOptionsButtonEl = document.getElementById("open-options");
 const optionsOverlayEl = new SettingsOverlay();
