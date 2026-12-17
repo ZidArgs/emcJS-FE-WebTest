@@ -1,5 +1,6 @@
 import FileLoader from "@emcjs/core/util/file/FileLoader.js";
 import "@emcjs/fe/ui/form/button/LinkButton.js";
+import "@emcjs/fe/ui/theme/ThemeEditor.js";
 
 const config = await FileLoader.json("./index.json");
 
@@ -113,12 +114,12 @@ function addPage(src) {
         defaultStyleLink.rel = "stylesheet";
         defaultStyleLink.type = "text/css";
         frameEl.contentDocument.head.appendChild(defaultStyleLink);
-        // load override theme
-        const overrideThemeLink = document.createElement("link");
-        overrideThemeLink.href = "/theme.css";
-        overrideThemeLink.rel = "stylesheet";
-        overrideThemeLink.type = "text/css";
-        frameEl.contentDocument.head.appendChild(overrideThemeLink);
+
+        // load theme editor
+        // const themeEditorScript = document.createElement("script");
+        // themeEditorScript.type = "module";
+        // themeEditorScript.src = "/injected.js";
+        // frameEl.contentDocument.head.appendChild(themeEditorScript);
     }, {once: true});
     frameEl.setAttribute("type", "text/html");
     frameEl.data = src;
