@@ -114,15 +114,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light"
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark"
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse"
                     }
                 ]
             }
@@ -185,16 +179,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light",
-                        "active": true
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark",
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse",
                         "active": true
                     }
                 ]
@@ -258,16 +245,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light",
-                        "disabled": true
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark",
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse",
                         "disabled": true
                     }
                 ]
@@ -325,15 +305,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light"
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark"
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse"
                     }
                 ]
             }
@@ -390,15 +364,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light"
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark"
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse"
                     }
                 ]
             }
@@ -455,15 +423,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light"
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark"
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse"
                     }
                 ]
             }
@@ -520,15 +482,9 @@
                     },
                     {
                         "type": "ActionButton",
-                        "name": "button_row.light",
-                        "text": "light",
-                        "variant": "light"
-                    },
-                    {
-                        "type": "ActionButton",
-                        "name": "button_row.dark",
-                        "text": "dark",
-                        "variant": "dark"
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse"
                     }
                 ]
             }
