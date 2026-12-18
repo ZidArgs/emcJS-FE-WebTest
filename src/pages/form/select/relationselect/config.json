@@ -59,7 +59,7 @@
             "type": "ActionButton",
             "name": "button.action_addEntries",
             "text": "add entries",
-            "icon": "⚡",
+            "icon": "add",
             "action": "addEntries"
         },
         {
