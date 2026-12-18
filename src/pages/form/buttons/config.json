@@ -117,6 +117,12 @@
                         "name": "button_row.inverse",
                         "text": "inverse",
                         "variant": "inverse"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.label",
+                        "text": "label",
+                        "variant": "label"
                     }
                 ]
             }
@@ -182,6 +188,13 @@
                         "name": "button_row.inverse",
                         "text": "inverse",
                         "variant": "inverse",
+                        "active": true
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.label",
+                        "text": "label",
+                        "variant": "label",
                         "active": true
                     }
                 ]
@@ -249,6 +262,159 @@
                         "text": "inverse",
                         "variant": "inverse",
                         "disabled": true
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.label",
+                        "text": "label",
+                        "variant": "label",
+                        "disabled": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "type": "Fieldset",
+        "label": "buttons in row (outline)",
+        "children": [
+            {
+                "type": "Row",
+                "children": [
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.normal",
+                        "text": "normal",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.primary",
+                        "text": "primary",
+                        "variant": "primary",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.secondary",
+                        "text": "secondary",
+                        "variant": "secondary",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.success",
+                        "text": "success",
+                        "variant": "success",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.danger",
+                        "text": "danger",
+                        "variant": "danger",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.warn",
+                        "text": "warn",
+                        "variant": "warn",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.info",
+                        "text": "info",
+                        "variant": "info",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse",
+                        "buttonStyle": "outline"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.label",
+                        "text": "label",
+                        "variant": "label",
+                        "buttonStyle": "outline"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "type": "Fieldset",
+        "label": "buttons in row (text)",
+        "children": [
+            {
+                "type": "Row",
+                "children": [
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.normal",
+                        "text": "normal",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.primary",
+                        "text": "primary",
+                        "variant": "primary",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.secondary",
+                        "text": "secondary",
+                        "variant": "secondary",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.success",
+                        "text": "success",
+                        "variant": "success",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.danger",
+                        "text": "danger",
+                        "variant": "danger",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.warn",
+                        "text": "warn",
+                        "variant": "warn",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.info",
+                        "text": "info",
+                        "variant": "info",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.inverse",
+                        "text": "inverse",
+                        "variant": "inverse",
+                        "buttonStyle": "text"
+                    },
+                    {
+                        "type": "ActionButton",
+                        "name": "button_row.label",
+                        "text": "label",
+                        "variant": "label",
+                        "buttonStyle": "text"
                     }
                 ]
             }

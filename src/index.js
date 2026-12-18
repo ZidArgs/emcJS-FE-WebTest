@@ -1,12 +1,18 @@
 import FileLoader from "@emcjs/core/util/file/FileLoader.js";
 import "@emcjs/fe/ui/form/button/LinkButton.js";
 import "@emcjs/fe/ui/theme/ThemeEditor.js";
+import "@emcjs/fe/ui/theme/ThemeSwitch.js";
 
 const config = await FileLoader.json("./index.json");
 
+const themeSwitchEl = document.getElementById("theme-switch");
 const listEl = document.getElementById("list");
 const pageLinkEl = document.getElementById("page-link");
 const viewContainerEl = document.getElementById("view-container");
+
+themeSwitchEl.addEventListener("change", () => {
+    document.documentElement.dataset.emcTheme = themeSwitchEl.value;
+});
 
 const SRC_PREFIX = "/pages/";
 const SRC_SUFFIX = "/index.html";
