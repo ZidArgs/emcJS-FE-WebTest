@@ -16,8 +16,8 @@
   "dependencies": {
     "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.7.0",
     "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.2",
-    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.5.0",
-    "jswebservice": "https://github.com/ZidArgs/JSWebservice.git/#3.2.5"
+    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.5.2",
+    "jswebservice": "https://github.com/ZidArgs/JSWebservice.git/#3.2.6"
   },
   "devDependencies": {
     "@babel/core": "^7.28.4",
