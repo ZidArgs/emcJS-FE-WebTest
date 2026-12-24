@@ -1,7 +1,7 @@
 {
-  "name": "emcjs-fe",
+  "name": "emcjs-fe-webtest",
   "version": "0.0.0",
-  "description": "Modular JS API - Frontend",
+  "description": "Modular JS API - Frontend - WebTest",
   "author": "Denis Weiß (ZidArgs)",
   "license": "GPL-3.0",
   "homepage": "https://github.com/ZidArgs/emcJS-FE-WebTest",
@@ -16,7 +16,7 @@
   "dependencies": {
     "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.7.0",
     "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.3",
-    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.5.2",
+    "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.6.0",
     "jswebservice": "https://github.com/ZidArgs/JSWebservice.git/#3.2.6"
   },
   "devDependencies": {
